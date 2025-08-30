@@ -1,0 +1,292 @@
+---
+title: Creating New Orders
+description: Learn how to create customer orders step-by-step in WorkSuite Fulfill
+---
+
+# Creating New Orders
+
+Creating orders in WorkSuite Fulfill is straightforward and helps ensure accurate fulfillment of your customers' plant needs. This guide walks you through the complete process.
+
+## Before You Start
+
+Make sure you have:
+- Customer information set up in the system
+- Current inventory available for ordering
+- Pricing configured for your customer
+- Delivery address confirmed with the customer
+
+## Starting a New Order
+
+### Accessing Order Creation
+
+1. Navigate to **Orders** in the main menu
+2. Click **Create New Order** or the **+** button
+3. You'll see the new order form
+
+### Selecting the Customer
+
+1. In the **Customer** field, start typing the customer name
+2. Select the correct customer from the dropdown list
+3. Customer information will auto-populate:
+   - Billing and shipping addresses
+   - Contact information  
+   - Assigned price group
+   - Payment terms
+
+<Tip>
+If you can't find the customer, make sure they're set up in the system first. You can quickly [add a new customer](/customers/adding-customers) if needed.
+</Tip>
+
+## Order Header Information
+
+### Required Information
+
+**Order Date**
+- Usually defaults to today's date
+- Change if the order was placed on a different date
+
+**Requested Delivery Date**
+- When the customer wants the order delivered
+- Helps with planning and scheduling
+- Shows as a target date for fulfillment
+
+**Customer Contact**
+- Select who to contact about this order
+- Usually defaults to primary contact
+- Choose order contact if different
+
+### Address Information
+
+**Billing Address**
+- Where the invoice will be sent
+- Usually defaults to customer's billing address
+- Can be changed for this order if needed
+
+**Shipping Address**
+- Where the order will be delivered
+- Defaults to customer's default shipping address
+- Select different address if needed
+- Add custom address for one-time deliveries
+
+### Optional Information
+
+**Purchase Order Number**
+- Customer's PO number for their records
+- Helps match invoices to their accounting
+- Appears on invoice and packing slip
+
+**Sales Representative**
+- Who sold or is managing this order
+- Useful for commission tracking
+- Helps with customer service questions
+
+**Order Notes**
+- Special instructions or requests
+- Internal notes for fulfillment team
+- Customer-specific requirements
+
+## Adding Items to the Order
+
+### Selecting Products
+
+1. In the order items section, click **Add Item** or **+**
+2. Search for products by:
+   - Product name or variety
+   - Category or type
+   - SKU or item code
+
+3. Select the product from the search results
+
+### Item Information
+
+For each item you add:
+
+**Quantity**
+- Number of units the customer wants
+- System shows available quantity
+- Warning if requesting more than available
+
+**Unit Price**
+- Auto-populates based on customer pricing
+- Can override for special deals
+- Shows price group being applied
+
+**Line Total**
+- Automatically calculated (quantity × unit price)
+- Updates as you change quantity or price
+
+### Checking Availability
+
+The system shows:
+- **Available**: Quantity ready for immediate sale
+- **On Hand**: Total quantity in inventory
+- **Reserved**: Already allocated to other orders
+
+<Warning>
+If you order more than what's available, the system will warn you. You can still create the order, but you'll need to manage the backorder or adjust quantities.
+</Warning>
+
+## Order Pricing
+
+### How Pricing Works
+
+Pricing is applied automatically based on:
+1. Customer's assigned price group
+2. Product-specific pricing for that group
+3. Any customer-specific overrides
+
+### Overriding Prices
+
+To change a price for this order:
+1. Click in the price field for the item
+2. Enter the new price
+3. Add a note explaining the price change (recommended)
+
+### Common Price Overrides
+
+- Volume discounts for large orders
+- Promotional pricing
+- Customer loyalty adjustments
+- Damaged or clearance items
+- Special contracts or agreements
+
+## Order Totals
+
+The system automatically calculates:
+
+**Subtotal**
+- Sum of all line items
+- Before taxes and discounts
+
+**Taxes**
+- Applied based on customer location and tax settings
+- Shows tax amount and rate
+
+**Total**
+- Final amount customer will pay
+- Subtotal + taxes - discounts
+
+### Discounts
+
+If your customer qualifies for discounts:
+1. Add discount in the totals section
+2. Choose discount type (percentage or dollar amount)
+3. Add reason for discount
+4. Total will update automatically
+
+## Reviewing the Order
+
+### Before Saving
+
+Double-check:
+- Customer information is correct
+- All items and quantities are accurate
+- Pricing looks correct
+- Delivery address is right
+- Special instructions are noted
+
+### Order Status
+
+New orders typically start as:
+- **Draft**: Still being created or modified
+- **Pending**: Waiting for approval or confirmation
+- **Confirmed**: Ready for fulfillment
+
+## Saving the Order
+
+### Save Options
+
+**Save Draft**
+- Saves order but keeps it editable
+- Use when you need to finish later
+- Customer doesn't receive confirmation
+
+**Save and Confirm**
+- Finalizes the order
+- Sends confirmation to customer
+- Moves to fulfillment process
+
+**Save and Print**
+- Saves order and opens print dialog
+- Useful for immediate packing slip
+- Can print invoice at same time
+
+## After Creating the Order
+
+### What Happens Next
+
+1. **Inventory Allocation**: Items are reserved for this order
+2. **Customer Notification**: Confirmation email sent (if enabled)
+3. **Fulfillment Queue**: Order appears in fulfillment lists
+4. **Status Tracking**: Order status can be updated as it progresses
+
+### Common Next Steps
+
+- [Add more items](/orders/adding-items) if customer calls with additions
+- [Update order status](/orders/order-status) as you fulfill the order
+- [Print packing slips](/orders/printing-invoices) for the fulfillment team
+- [Generate invoices](/orders/printing-invoices) for billing
+
+## Common Scenarios
+
+### Rush Orders
+
+For urgent orders:
+1. Set delivery date to today or tomorrow
+2. Add note about rush requirements
+3. Contact fulfillment team directly
+4. Consider priority shipping options
+
+### Backorders
+
+When items aren't available:
+1. Create order with requested quantities
+2. System tracks backorder amounts
+3. Partial shipment when items available
+4. Notify customer of delayed items
+
+### Special Orders
+
+For custom or special requests:
+1. Add detailed notes in order comments
+2. Contact customer to confirm special requirements
+3. May require custom pricing
+4. Allow extra time for fulfillment
+
+## Tips for Success
+
+<Card title="Order Creation Best Practices" icon="clipboard-list">
+- Verify customer information before placing large orders
+- Check inventory levels for all items before confirming
+- Include clear notes for special requirements
+- Double-check delivery addresses for accuracy
+- Confirm pricing with customer for large or unusual orders
+</Card>
+
+## Troubleshooting
+
+### Common Issues
+
+**Customer Not Found**
+- Check spelling of customer name
+- Search by phone number or contact name
+- Customer may need to be added to system first
+
+**Items Not Available**
+- Check if inventory counts are current
+- Look for similar varieties that are available
+- Consider partial shipment options
+
+**Pricing Looks Wrong**
+- Verify customer's assigned price group
+- Check if product has current pricing
+- Look for any price overrides or special contracts
+
+## What's Next?
+
+After creating your order:
+
+- [Learn how to add more items](/orders/adding-items) to existing orders
+- [Understand order status management](/orders/order-status) for tracking
+- [Generate invoices and packing slips](/orders/printing-invoices) for fulfillment
+- [View order details](/orders/order-details) to see complete information

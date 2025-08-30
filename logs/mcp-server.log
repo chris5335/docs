@@ -1,0 +1,6 @@
+{"level":"info","message":"Starting SQL Server MCP Server...","timestamp":"2025-08-29T21:05:58.731Z"}
+{"level":"info","message":"Loaded 3 database connections","timestamp":"2025-08-29T21:05:58.734Z"}
+{"level":"info","message":"Registered 7 MCP tools","timestamp":"2025-08-29T21:05:58.735Z"}
+{"level":"info","message":"MCP Server starting with stdio transport...","timestamp":"2025-08-29T21:05:58.735Z"}
+{"level":"info","message":"SQL Server MCP Server running successfully!","timestamp":"2025-08-29T21:05:58.736Z"}
+{"level":"info","message":"ListTools request received","timestamp":"2025-08-29T21:05:58.744Z"}
